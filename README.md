@@ -8,6 +8,12 @@ Coleção de aplicações experimentais. Cada aplicação vive na sua própria p
 |---|---|---|
 | Chat Cifrado | Chat ponta a ponta entre duas pessoas, com chaves RSA. Mensagens são destruídas ao serem lidas. O gerador de chaves fica dentro do próprio chat. | [`apps/chat-cifrado`](apps/chat-cifrado) |
 
+## Newsletter
+
+| Projeto | O que é | Pasta |
+|---|---|---|
+| Data & Analytics Weekly | Newsletter semanal de engenharia de dados, IA, agentes, produtos de dados e data science. Uma página HTML por edição, com guardrail que bloqueia informação interna. | [`data-analytics-weekly`](data-analytics-weekly) |
+
 ## Estrutura
 
 ```
