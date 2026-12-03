@@ -218,17 +218,24 @@ main section.band{margin-top:24px}
 h2,h3{break-after:avoid}
 a.ref::after,a.ref-in::after{content:""}
 }
+a.tb-btn{display:inline-flex;align-items:center;text-decoration:none}
+.cv-acts{display:flex;gap:10px;flex-wrap:wrap}
+.cv-go.ghost{background:transparent;color:#0C2E20;border:2px solid #0C2E20}
+.cv-go.ghost:hover,.cv-go.ghost:focus-visible{background:#0C2E20;color:#FFFFFF}
+@media(max-width:520px){.tb-btn{padding:0 10px}}
+.cv-all{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:2px solid #0C2E20;border-radius:999px;color:#0C2E20;text-decoration:none;font-weight:700}
+.cv-all:hover,.cv-all:focus-visible{background:#0C2E20;color:#FFFFFF;outline:none}
 </style>
 </head>
 <body id="top">
 <div class="topbar" role="banner">
-<div class="tb"><a class="tb-t" href="#top">Data &amp; Analytics Weekly</a><span class="tb-c" id="cur" aria-live="polite"><small>Início</small>Edição de 23/11/2026</span><span class="pct" id="pct">0%</span><button class="tb-btn" id="tomenu" type="button" aria-label="Voltar ao índice">☰ Índice</button></div>
+<div class="tb"><a class="tb-t" href="#top">Data &amp; Analytics Weekly</a><span class="tb-c" id="cur" aria-live="polite"><small>Início</small>Edição de 23/11/2026</span><span class="pct" id="pct">0%</span><a class="tb-btn" href="../" aria-label="Ver todas as edições">Edições</a><button class="tb-btn" id="tomenu" type="button" aria-label="Voltar ao índice">☰ Índice</button></div>
 <div class="prog" role="progressbar" aria-label="Progresso de leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progbar"><i id="prog"></i></div>
 </div>
 <section class="cover" id="capa" aria-label="Capa">
 <div class="cv-mark" aria-hidden="true">23.11</div>
 <div class="wrap">
-<div class="cv-top"><span>Dados &amp; Analytics</span><span>Edição de 23/11/2026</span></div>
+<div class="cv-top"><a class="cv-all" href="../">← Todas as edições</a><span>Edição de 23/11/2026</span></div>
 <h1 class="cv-mast">Data &amp; Analytics<span>Weekly</span></h1>
 <div class="cv-rule"><span>Engenharia de dados · Databricks · IA e agentes · Produtos de dados · Data Science · Open source · Eventos</span><span>Leitura semanal</span></div>
 <div class="cv-body">
@@ -241,7 +248,7 @@ a.ref::after,a.ref-in::after{content:""}
 <li><a href="#ds"><i>08</i><div><b>Previsão com feriados e preço, direto em SQL</b><span>ai_forecast v2 em GA</span></div></a></li>
 </ol></div>
 </div>
-<div class="cv-foot"><span>12 seções · cerca de 18 min de leitura</span><a class="cv-go" href="#resumo">Começar a ler ↓</a></div>
+<div class="cv-foot"><span>12 seções · cerca de 18 min de leitura</span><div class="cv-acts"><a class="cv-go ghost" href="../">Todas as edições</a><a class="cv-go" href="#resumo">Começar a ler ↓</a></div></div>
 </div>
 </section>
 <header class="band hero" id="resumo"><div class="wrap">
