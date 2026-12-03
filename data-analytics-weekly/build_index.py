@@ -38,18 +38,18 @@ page = f"""<!DOCTYPE html>
 <title>Data &amp; Analytics Weekly · Edições</title>
 <style>
 :root{{color-scheme:light}}
-body{{margin:0;background:#D7D0BB;color:#0C2E20;font:16px/1.5 Arial,Helvetica,sans-serif}}
+body{{margin:0;background:#EDE7DA;color:#0C2E20;font:16px/1.5 Arial,Helvetica,sans-serif}}
 .wrap{{max-width:860px;margin:0 auto;padding:40px 20px 60px}}
 .top{{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid #0C2E20;padding-bottom:10px}}
 h1{{font:700 clamp(44px,9vw,92px)/.9 Georgia,serif;letter-spacing:-.03em;margin:28px 0 6px}}
 h1 i{{display:block;font-weight:400;color:#8A6C33}}
 p.lede{{max-width:60ch;margin:16px 0 22px}}
 .go{{display:inline-block;background:#0C2E20;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px}}
-.go:hover,.go:focus-visible{{background:#B95F16;outline:none}}
+.go:hover,.go:focus-visible{{background:#1F7A4D;outline:none}}
 h2{{font:700 22px Georgia,serif;margin:40px 0 8px}}
 ul{{list-style:none;margin:0;padding:0;border-top:1px solid rgba(12,46,32,.35)}}
 li a{{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(12,46,32,.35);text-decoration:none;color:inherit}}
-li a:hover b,li a:focus-visible b{{text-decoration:underline;text-decoration-color:#B95F16}}
+li a:hover b,li a:focus-visible b{{text-decoration:underline;text-decoration-color:#1F7A4D}}
 .d{{font:700 16px Georgia,serif;color:#8A6C33}}
 b{{font:700 18px Georgia,serif}}
 footer{{margin-top:36px;font-size:13px;color:#4A4A4A}}
