@@ -24,8 +24,11 @@ experiments/
 │       ├── src/worker.js     # código do servidor (opcional para apps só estáticos)
 │       ├── public/           # páginas e arquivos estáticos
 │       └── README.md         # o que o app faz e como rodar
+├── data-analytics-weekly/    # newsletter semanal (HTML por edição + guardrail)
+├── CLAUDE.md / AGENTS.md     # instruções para agentes (sempre atualizar este README)
 └── .github/workflows/
-    └── deploy.yml            # publica no Cloudflare os apps alterados
+    ├── deploy.yml            # publica no Cloudflare os apps alterados
+    └── data-analytics-weekly-guardrail.yml  # bloqueia informação interna na newsletter
 ```
 
 ## Publicação (Cloudflare Workers)
