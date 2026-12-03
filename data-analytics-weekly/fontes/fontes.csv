@@ -1,0 +1,248 @@
+nome,tipo,porte,tema,idioma,url,nota
+TechCrunch,portal,grande,tecnologia e negócios,en,https://techcrunch.com,
+The Verge,portal,grande,tecnologia e negócios,en,https://www.theverge.com,
+VentureBeat,portal,grande,tecnologia e negócios,en,https://venturebeat.com,
+Wired,portal,grande,tecnologia e negócios,en,https://www.wired.com,
+Ars Technica,portal,grande,tecnologia e negócios,en,https://arstechnica.com,
+MIT Technology Review,portal,grande,tecnologia e negócios,en,https://www.technologyreview.com,
+Reuters Technology,portal,grande,tecnologia e negócios,en,https://www.reuters.com/technology/,
+Bloomberg Technology,portal,grande,tecnologia e negócios,en,https://www.bloomberg.com/technology,
+The Information,portal,grande,tecnologia e negócios,en,https://www.theinformation.com,
+Axios (tecnologia),portal,grande,tecnologia e negócios,en,https://www.axios.com/technology,
+CNBC Tech,portal,grande,tecnologia e negócios,en,https://www.cnbc.com/technology/,
+Fortune (AI),portal,grande,tecnologia e negócios,en,https://fortune.com/section/artificial-intelligence/,
+Business Insider (tech),portal,grande,tecnologia e negócios,en,https://www.businessinsider.com/tech,
+Fox Business (tech),portal,grande,tecnologia e negócios,en,https://www.foxbusiness.com/technology,
+ZDNET,portal,grande,tecnologia e negócios,en,https://www.zdnet.com,
+Engadget,portal,grande,tecnologia e negócios,en,https://www.engadget.com,
+GeekWire,portal,grande,tecnologia e negócios,en,https://www.geekwire.com,
+Financial Times (tech),portal,grande,tecnologia e negócios,en,https://www.ft.com/technology,
+The New Stack,portal,médio,engenharia de software e dados,en,https://thenewstack.io,
+InfoQ,portal,médio,"arquitetura, dados e IA",en,https://www.infoq.com,
+The Register,portal,médio,TI corporativa,en,https://www.theregister.com,
+SiliconANGLE / theCUBE,portal,médio,"nuvem, dados e IA",en,https://siliconangle.com,
+InfoWorld,portal,médio,desenvolvimento e dados,en,https://www.infoworld.com,
+TechTarget (Data Management),portal,médio,gestão de dados,en,https://www.techtarget.com/searchdatamanagement/,
+BigDATAwire (HPCwire),portal,médio,big data e analytics,en,https://www.hpcwire.com/bigdatawire/,
+AIwire (HPCwire),portal,médio,IA corporativa,en,https://www.hpcwire.com/aiwire/,
+Diginomica,portal,médio,software corporativo,en,https://diginomica.com,
+Solutions Review,portal,médio,"dados, BI e IA (resumos semanais)",en,https://solutionsreview.com,
+Constellation Research,portal,médio,análise de mercado,en,https://www.constellationr.com,
+Futurum Group,portal,médio,análise de mercado,en,https://futurumgroup.com,
+Blocks & Files,portal,médio,armazenamento e dados,en,https://www.blocksandfiles.com,
+TechRepublic,portal,médio,TI corporativa,en,https://www.techrepublic.com,
+eWeek,portal,médio,TI corporativa,en,https://www.eweek.com,
+CIO.com,portal,médio,liderança de TI,en,https://www.cio.com,
+Computerworld,portal,médio,TI corporativa,en,https://www.computerworld.com,
+Techzine,portal,médio,TI corporativa (Europa),en,https://www.techzine.eu,
+RTInsights,portal,médio,analytics em tempo real,en,https://www.rtinsights.com,
+The Decoder,portal,médio,IA,en,https://the-decoder.com,
+MarkTechPost,portal,médio,pesquisa em IA,en,https://www.marktechpost.com,
+KDnuggets,portal,médio,data science e ML,en,https://www.kdnuggets.com,
+Towards Data Science,portal,médio,data science e ML,en,https://towardsdatascience.com,
+Analytics Vidhya,portal,médio,data science e ML,en,https://www.analyticsvidhya.com,
+Analytics India Magazine,portal,médio,IA e analytics,en,https://analyticsindiamag.com,
+Let's Data Science (notícias),portal,médio,IA e dados,en,https://letsdatascience.com/news,
+Techstrong.ai,portal,médio,IA corporativa,en,https://techstrong.ai,
+Slator,portal,médio,IA de linguagem,en,https://slator.com,
+Retail Dive,portal,médio,"varejo, e-commerce e IA",en,https://www.retaildive.com,
+Chain Store Age,portal,médio,"varejo, e-commerce e IA",en,https://chainstoreage.com,
+Modern Retail,portal,médio,"varejo, e-commerce e IA",en,https://www.modernretail.co,
+CMSWire,portal,médio,"varejo, e-commerce e IA",en,https://www.cmswire.com,
+PaymentsJournal,portal,médio,"varejo, e-commerce e IA",en,https://www.paymentsjournal.com,
+Digital Commerce 360,portal,médio,"varejo, e-commerce e IA",en,https://www.digitalcommerce360.com,
+Retail TouchPoints,portal,médio,"varejo, e-commerce e IA",en,https://www.retailtouchpoints.com,
+PPC Land,portal,médio,"varejo, e-commerce e IA",en,https://ppc.land,
+Exame (Inteligência Artificial),portal,grande,negócios e IA,pt,https://exame.com/inteligencia-artificial/,
+Valor Econômico (tecnologia),portal,grande,negócios e tecnologia,pt,https://valor.globo.com/empresas/tech/,
+InfoMoney (tecnologia),portal,grande,negócios e tecnologia,pt,https://www.infomoney.com.br/negocios/,
+Folha (tec),portal,grande,tecnologia,pt,https://www1.folha.uol.com.br/tec/,
+Estadão Link,portal,grande,tecnologia,pt,https://www.estadao.com.br/link/,
+g1 Tecnologia,portal,grande,tecnologia,pt,https://g1.globo.com/tecnologia/,
+Olhar Digital,portal,grande,tecnologia,pt,https://olhardigital.com.br,
+Tecnoblog,portal,grande,tecnologia,pt,https://tecnoblog.net,
+Canaltech,portal,grande,tecnologia,pt,https://canaltech.com.br,
+Tecmundo,portal,grande,tecnologia,pt,https://www.tecmundo.com.br,
+NeoFeed,portal,médio,negócios e inovação,pt,https://neofeed.com.br,
+MIT Technology Review Brasil,portal,médio,tecnologia e IA,pt,https://mittechreview.com.br,
+IT Forum,portal,médio,TI corporativa,pt,https://itforum.com.br,
+TI Inside,portal,médio,TI corporativa,pt,https://tiinside.com.br,
+Baguete,portal,médio,TI corporativa,pt,https://www.baguete.com.br,
+Convergência Digital,portal,médio,TI e telecom,pt,https://www.convergenciadigital.com.br,
+Computerworld Brasil,portal,médio,TI corporativa,pt,https://computerworld.com.br,
+InfoQ Brasil,portal,médio,"arquitetura, dados e IA",pt,https://www.infoq.com/br/,
+StartSe,portal,médio,inovação e negócios,pt,https://www.startse.com,
+Mercado & Consumo,portal,médio,varejo,pt,https://mercadoeconsumo.com.br,
+E-Commerce Brasil,portal,médio,e-commerce,pt,https://www.ecommercebrasil.com.br,
+Meio & Mensagem (Proxxima),portal,médio,marketing e tecnologia,pt,https://www.meioemensagem.com.br/proxxima,
+Showmetech,portal,médio,tecnologia,pt,https://www.showmetech.com.br,
+Distrito (blog),portal,nicho,inovação e IA,pt,https://www.distrito.me/blog,
+Data Hackers (newsletter),portal,médio,dados e IA,pt,https://www.datahackers.news,
+Data Engineering Weekly,newsletter,médio,engenharia de dados,en,https://www.dataengineeringweekly.com,
+Analytics Engineering Roundup (dbt),newsletter,médio,analytics engineering,en,https://roundup.getdbt.com,
+Seattle Data Guy,newsletter,nicho,engenharia de dados,en,https://seattledataguy.substack.com,
+Data Engineering Central,newsletter,nicho,engenharia de dados,en,https://dataengineeringcentral.substack.com,
+Joe Reis,newsletter,nicho,engenharia de dados,en,https://joereis.substack.com,
+benn.substack (Benn Stancil),newsletter,nicho,analytics e mercado de dados,en,https://benn.substack.com,
+Start Data Engineering,newsletter,nicho,engenharia de dados,en,https://www.startdataengineering.com,
+Simon Späti (ssp.sh),newsletter,nicho,engenharia de dados,en,https://www.ssp.sh,
+Apache Data Lakehouse Weekly (Alex Merced),newsletter,nicho,"Iceberg, Polaris, Arrow, Parquet",en,https://amdatalakehouse.substack.com,
+Data Elixir,newsletter,nicho,data science,en,https://dataelixir.com,
+Data Science Weekly,newsletter,nicho,data science,en,https://www.datascienceweekly.org,
+TLDR AI,newsletter,grande,IA,en,https://tldr.tech/ai,
+TLDR Data,newsletter,médio,dados,en,https://tldr.tech/data,
+The Rundown AI,newsletter,grande,IA,en,https://www.therundown.ai,
+The Neuron,newsletter,grande,IA,en,https://www.theneurondaily.com,
+Superhuman AI,newsletter,grande,IA,en,https://www.superhuman.ai,
+Ben's Bites,newsletter,médio,IA,en,https://www.bensbites.com,
+The Batch (DeepLearning.AI),newsletter,grande,IA,en,https://www.deeplearning.ai/the-batch/,
+Import AI (Jack Clark),newsletter,médio,pesquisa e política de IA,en,https://jack-clark.net,
+AlphaSignal,newsletter,médio,pesquisa e modelos,en,https://alphasignal.ai,
+TheSequence,newsletter,médio,pesquisa em IA,en,https://thesequence.substack.com,
+Last Week in AI,newsletter,médio,IA,en,https://lastweekin.ai,
+The Median (DataCamp),newsletter,médio,dados e IA,en,https://www.datacamp.com/newsletter,
+One Useful Thing (Ethan Mollick),newsletter,médio,IA no trabalho,en,https://www.oneusefulthing.org,
+Simon Willison,newsletter,nicho,LLMs e engenharia de IA,en,https://simonwillison.net,
+Interconnects (Nathan Lambert),newsletter,nicho,modelos abertos e pós-treino,en,https://www.interconnects.ai,
+Ahead of AI (Sebastian Raschka),newsletter,nicho,pesquisa em LLMs,en,https://magazine.sebastianraschka.com,
+Latent Space (newsletter e AINews),newsletter,médio,engenharia de IA,en,https://www.latent.space,
+ChinAI,newsletter,nicho,IA na China,en,https://chinai.substack.com,
+Techpresso,newsletter,médio,tecnologia e IA,en,https://www.techpresso.co,
+AI Weekly (aiweekly.co),newsletter,nicho,IA (alertas diários),en,https://aiweekly.co,
+Business Conversations (Buttondown),newsletter,nicho,agentes de consumo,en,https://buttondown.com/bizconvos,
+Next AI Model (Buttondown),newsletter,nicho,lançamentos de modelos,en,https://buttondown.com/llmdrops,
+ThursdAI,newsletter,nicho,lançamentos de IA,en,https://thursdai.news,
+DuckDB Ecosystem Newsletter (MotherDuck),newsletter,nicho,DuckDB,en,https://motherduck.com/blog/,
+Data Hackers News,newsletter,médio,dados e IA,pt,https://www.datahackers.news,
+The News (tech),newsletter,grande,notícias gerais e tecnologia,pt,https://thenewscc.com.br,
+Hacker News,agregador/comunidade,grande,comunidade de tecnologia,en,https://news.ycombinator.com,
+Reddit r/dataengineering,agregador/comunidade,médio,engenharia de dados,en,https://www.reddit.com/r/dataengineering/,
+Reddit r/MachineLearning,agregador/comunidade,médio,ML,en,https://www.reddit.com/r/MachineLearning/,
+Reddit r/LocalLLaMA,agregador/comunidade,médio,modelos abertos,en,https://www.reddit.com/r/LocalLLaMA/,
+Reddit r/datascience,agregador/comunidade,médio,data science,en,https://www.reddit.com/r/datascience/,
+Reddit r/ClaudeAI,agregador/comunidade,médio,Claude,en,https://www.reddit.com/r/ClaudeAI/,
+Digg AI,agregador/comunidade,médio,agregador de IA,en,https://digg.com/ai,
+BizToc,agregador/comunidade,médio,agregador de negócios,en,https://biztoc.com,
+The Outpost AI,agregador/comunidade,nicho,agregador de IA,en,https://theoutpost.ai,
+releases.sh (dados),agregador/comunidade,nicho,lançamentos de ferramentas de dados,en,https://releases.sh/collections/data-engineering,
+Releasebot,agregador/comunidade,nicho,notas de versão,en,https://releasebot.io,
+Capital & Compute,agregador/comunidade,nicho,preço e índice de modelos,en,https://capitalandcompute.net,
+LLM Stats,agregador/comunidade,nicho,benchmarks de modelos,en,https://llm-stats.com,
+Artificial Analysis,agregador/comunidade,médio,índice de modelos,en,https://artificialanalysis.ai,
+Hugging Face (blog e trending),agregador/comunidade,médio,modelos abertos,en,https://huggingface.co/blog,
+"arXiv (cs.LG, cs.DB)",agregador/comunidade,médio,artigos científicos,en,https://arxiv.org/list/cs.DB/recent,
+GitHub Trending,agregador/comunidade,grande,projetos open source,en,https://github.com/trending,
+FourWeekMBA,agregador/comunidade,nicho,negócios e IA,en,https://fourweekmba.com,
+Dealroom (notícias),agregador/comunidade,nicho,startups e mercado,en,https://dealroom.co/news,
+Databricks Blog,blog oficial,médio,fornecedor / projeto,en,https://www.databricks.com/blog,fonte primária; não conta como repercussão
+Databricks Release Notes,blog oficial,médio,fornecedor / projeto,en,https://docs.databricks.com/aws/en/release-notes/product/,fonte primária; não conta como repercussão
+Snowflake Blog,blog oficial,médio,fornecedor / projeto,en,https://www.snowflake.com/en/blog/,fonte primária; não conta como repercussão
+dbt Labs Blog,blog oficial,médio,fornecedor / projeto,en,https://www.getdbt.com/blog,fonte primária; não conta como repercussão
+AWS Big Data Blog,blog oficial,médio,fornecedor / projeto,en,https://aws.amazon.com/blogs/big-data/,fonte primária; não conta como repercussão
+AWS News Blog,blog oficial,médio,fornecedor / projeto,en,https://aws.amazon.com/blogs/aws/,fonte primária; não conta como repercussão
+Google Cloud Blog (dados e IA),blog oficial,médio,fornecedor / projeto,en,https://cloud.google.com/blog/products/data-analytics,fonte primária; não conta como repercussão
+Microsoft Fabric Blog,blog oficial,médio,fornecedor / projeto,en,https://blog.fabric.microsoft.com,fonte primária; não conta como repercussão
+DuckDB Blog,blog oficial,médio,fornecedor / projeto,en,https://duckdb.org/news/,fonte primária; não conta como repercussão
+MotherDuck Blog,blog oficial,médio,fornecedor / projeto,en,https://motherduck.com/blog/,fonte primária; não conta como repercussão
+ClickHouse Blog,blog oficial,médio,fornecedor / projeto,en,https://clickhouse.com/blog,fonte primária; não conta como repercussão
+Confluent Blog,blog oficial,médio,fornecedor / projeto,en,https://www.confluent.io/blog/,fonte primária; não conta como repercussão
+Dremio Blog,blog oficial,médio,fornecedor / projeto,en,https://www.dremio.com/blog/,fonte primária; não conta como repercussão
+Fivetran Blog,blog oficial,médio,fornecedor / projeto,en,https://www.fivetran.com/blog,fonte primária; não conta como repercussão
+Atlan (Know),blog oficial,médio,fornecedor / projeto,en,https://atlan.com/know/,fonte primária; não conta como repercussão
+Anthropic News,blog oficial,médio,fornecedor / projeto,en,https://www.anthropic.com/news,fonte primária; não conta como repercussão
+OpenAI News,blog oficial,médio,fornecedor / projeto,en,https://openai.com/news/,fonte primária; não conta como repercussão
+Google DeepMind Blog,blog oficial,médio,fornecedor / projeto,en,https://deepmind.google/discover/blog/,fonte primária; não conta como repercussão
+Meta AI Blog,blog oficial,médio,fornecedor / projeto,en,https://ai.meta.com/blog/,fonte primária; não conta como repercussão
+Mistral AI News,blog oficial,médio,fornecedor / projeto,en,https://mistral.ai/news/,fonte primária; não conta como repercussão
+Apache Iceberg,blog oficial,médio,fornecedor / projeto,en,https://iceberg.apache.org,fonte primária; não conta como repercussão
+Apache Spark News,blog oficial,médio,fornecedor / projeto,en,https://spark.apache.org/news/,fonte primária; não conta como repercussão
+Data Engineering Podcast (Tobias Macey),podcast,médio,engenharia de dados,en,https://www.youtube.com/results?search_query=Data+Engineering+Podcast+%28Tobias+Macey%29,também em Spotify e Apple Podcasts
+The Analytics Engineering Podcast (dbt),podcast,nicho,analytics engineering,en,https://www.youtube.com/results?search_query=The+Analytics+Engineering+Podcast+%28dbt%29,também em Spotify e Apple Podcasts
+Monday Morning Data Chat,podcast,nicho,engenharia de dados,en,https://www.youtube.com/results?search_query=Monday+Morning+Data+Chat,também em Spotify e Apple Podcasts
+The Joe Reis Show,podcast,nicho,engenharia de dados,en,https://www.youtube.com/results?search_query=The+Joe+Reis+Show,também em Spotify e Apple Podcasts
+Data Brew (Databricks),podcast,nicho,dados e IA,en,https://www.youtube.com/results?search_query=Data+Brew+%28Databricks%29,também em Spotify e Apple Podcasts
+The Data Flowcast (Airflow),podcast,nicho,orquestração,en,https://www.youtube.com/results?search_query=The+Data+Flowcast+%28Airflow%29,também em Spotify e Apple Podcasts
+Analytics Power Hour,podcast,nicho,analytics,en,https://www.youtube.com/results?search_query=Analytics+Power+Hour,também em Spotify e Apple Podcasts
+DataFramed (DataCamp),podcast,médio,dados e IA,en,https://www.youtube.com/results?search_query=DataFramed+%28DataCamp%29,também em Spotify e Apple Podcasts
+Data Skeptic,podcast,médio,data science,en,https://www.youtube.com/results?search_query=Data+Skeptic,também em Spotify e Apple Podcasts
+Super Data Science (Jon Krohn),podcast,médio,data science e IA,en,https://www.youtube.com/results?search_query=Super+Data+Science+%28Jon+Krohn%29,também em Spotify e Apple Podcasts
+Practical AI,podcast,médio,IA aplicada,en,https://www.youtube.com/results?search_query=Practical+AI,também em Spotify e Apple Podcasts
+The TWIML AI Podcast,podcast,médio,ML e IA,en,https://www.youtube.com/results?search_query=The+TWIML+AI+Podcast,também em Spotify e Apple Podcasts
+Latent Space: The AI Engineer Podcast,podcast,médio,engenharia de IA,en,https://www.youtube.com/results?search_query=Latent+Space%3A+The+AI+Engineer+Podcast,também em Spotify e Apple Podcasts
+The Cognitive Revolution,podcast,médio,IA,en,https://www.youtube.com/results?search_query=The+Cognitive+Revolution,também em Spotify e Apple Podcasts
+No Priors,podcast,médio,IA e startups,en,https://www.youtube.com/results?search_query=No+Priors,também em Spotify e Apple Podcasts
+Dwarkesh Podcast,podcast,médio,pesquisa de fronteira,en,https://www.youtube.com/results?search_query=Dwarkesh+Podcast,também em Spotify e Apple Podcasts
+Hard Fork (NYT),podcast,grande,tecnologia,en,https://www.youtube.com/results?search_query=Hard+Fork+%28NYT%29,também em Spotify e Apple Podcasts
+The AI Daily Brief,podcast,médio,notícias de IA,en,https://www.youtube.com/results?search_query=The+AI+Daily+Brief,também em Spotify e Apple Podcasts
+Machine Learning Street Talk,podcast,médio,pesquisa em ML,en,https://www.youtube.com/results?search_query=Machine+Learning+Street+Talk,também em Spotify e Apple Podcasts
+How I AI,podcast,nicho,IA no trabalho,en,https://www.youtube.com/results?search_query=How+I+AI,também em Spotify e Apple Podcasts
+Lex Fridman Podcast,podcast,grande,tecnologia e ciência,en,https://www.youtube.com/results?search_query=Lex+Fridman+Podcast,também em Spotify e Apple Podcasts
+Data Hackers Podcast,podcast,médio,dados e IA,pt,https://www.youtube.com/results?search_query=Data+Hackers+Podcast,também em Spotify e Apple Podcasts
+Hipsters Ponto Tech,podcast,médio,tecnologia,pt,https://www.youtube.com/results?search_query=Hipsters+Ponto+Tech,também em Spotify e Apple Podcasts
+Amazon Web Services,canal YouTube,grande,keynotes e lançamentos,en,https://www.youtube.com/results?search_query=Amazon+Web+Services,
+Databricks,canal YouTube,médio,lançamentos e cases,en,https://www.youtube.com/results?search_query=Databricks,
+Snowflake Inc.,canal YouTube,médio,lançamentos e cases,en,https://www.youtube.com/results?search_query=Snowflake+Inc.,
+Microsoft Fabric,canal YouTube,médio,Fabric e Power BI,en,https://www.youtube.com/results?search_query=Microsoft+Fabric,
+Google Cloud Tech,canal YouTube,grande,nuvem e IA,en,https://www.youtube.com/results?search_query=Google+Cloud+Tech,
+AI Engineer (conferência),canal YouTube,médio,engenharia de IA,en,https://www.youtube.com/results?search_query=AI+Engineer+%28confer%C3%AAncia%29,
+DeepLearningAI,canal YouTube,grande,cursos de IA,en,https://www.youtube.com/results?search_query=DeepLearningAI,
+Seattle Data Guy,canal YouTube,médio,engenharia de dados,en,https://www.youtube.com/results?search_query=Seattle+Data+Guy,
+Data with Zach,canal YouTube,médio,engenharia de dados,en,https://www.youtube.com/results?search_query=Data+with+Zach,
+Andreas Kretz Learn Data Engineering,canal YouTube,nicho,engenharia de dados,en,https://www.youtube.com/results?search_query=Andreas+Kretz+Learn+Data+Engineering,
+Alex The Analyst,canal YouTube,grande,analytics,en,https://www.youtube.com/results?search_query=Alex+The+Analyst,
+Luke Barousse,canal YouTube,médio,analytics,en,https://www.youtube.com/results?search_query=Luke+Barousse,
+StatQuest with Josh Starmer,canal YouTube,grande,estatística e ML,en,https://www.youtube.com/results?search_query=StatQuest+with+Josh+Starmer,
+3Blue1Brown,canal YouTube,grande,matemática e redes neurais,en,https://www.youtube.com/results?search_query=3Blue1Brown,
+Two Minute Papers,canal YouTube,grande,pesquisa em IA,en,https://www.youtube.com/results?search_query=Two+Minute+Papers,
+Yannic Kilcher,canal YouTube,médio,artigos de ML,en,https://www.youtube.com/results?search_query=Yannic+Kilcher,
+AI Explained,canal YouTube,médio,notícias de IA,en,https://www.youtube.com/results?search_query=AI+Explained,
+Matthew Berman,canal YouTube,grande,notícias e testes de IA,en,https://www.youtube.com/results?search_query=Matthew+Berman,
+Fireship,canal YouTube,grande,desenvolvimento,en,https://www.youtube.com/results?search_query=Fireship,
+Andrej Karpathy,canal YouTube,grande,LLMs,en,https://www.youtube.com/results?search_query=Andrej+Karpathy,
+Sam Witteveen,canal YouTube,nicho,agentes e LLMs,en,https://www.youtube.com/results?search_query=Sam+Witteveen,
+Krish Naik,canal YouTube,grande,data science,en,https://www.youtube.com/results?search_query=Krish+Naik,
+codebasics,canal YouTube,grande,data science,en,https://www.youtube.com/results?search_query=codebasics,
+sentdex,canal YouTube,grande,Python e ML,en,https://www.youtube.com/results?search_query=sentdex,
+freeCodeCamp.org,canal YouTube,grande,programação e dados,en,https://www.youtube.com/results?search_query=freeCodeCamp.org,
+Ken Jee,canal YouTube,médio,carreira em dados,en,https://www.youtube.com/results?search_query=Ken+Jee,
+NBC News (tecnologia),canal YouTube,grande,notícias,en,https://www.youtube.com/results?search_query=NBC+News+%28tecnologia%29,
+CNBC Television,canal YouTube,grande,negócios,en,https://www.youtube.com/results?search_query=CNBC+Television,
+Data Hackers,canal YouTube,médio,dados e IA,pt,https://www.youtube.com/results?search_query=Data+Hackers,
+Téo Me Why,canal YouTube,nicho,dados e IA,pt,https://www.youtube.com/results?search_query=T%C3%A9o+Me+Why,
+Programação Dinâmica,canal YouTube,médio,IA e programação,pt,https://www.youtube.com/results?search_query=Programa%C3%A7%C3%A3o+Din%C3%A2mica,
+Código Fonte TV,canal YouTube,grande,tecnologia,pt,https://www.youtube.com/results?search_query=C%C3%B3digo+Fonte+TV,
+Filipe Deschamps,canal YouTube,grande,notícias de tecnologia,pt,https://www.youtube.com/results?search_query=Filipe+Deschamps,
+Fabio Akita,canal YouTube,grande,tecnologia,pt,https://www.youtube.com/results?search_query=Fabio+Akita,
+Mario Filho,canal YouTube,nicho,machine learning,pt,https://www.youtube.com/results?search_query=Mario+Filho,
+Sandeco,canal YouTube,médio,IA,pt,https://www.youtube.com/results?search_query=Sandeco,
+Hashtag Treinamentos,canal YouTube,grande,dados e Excel,pt,https://www.youtube.com/results?search_query=Hashtag+Treinamentos,
+#dataengineering,tag de vídeo,—,engenharia de dados,en,https://www.youtube.com/hashtag/dataengineering,"usar também no TikTok, Instagram e LinkedIn"
+#engenhariadedados,tag de vídeo,—,engenharia de dados,pt,https://www.youtube.com/hashtag/engenhariadedados,"usar também no TikTok, Instagram e LinkedIn"
+#databricks,tag de vídeo,—,Databricks,en,https://www.youtube.com/hashtag/databricks,"usar também no TikTok, Instagram e LinkedIn"
+#snowflake,tag de vídeo,—,Snowflake,en,https://www.youtube.com/hashtag/snowflake,"usar também no TikTok, Instagram e LinkedIn"
+#dbt,tag de vídeo,—,dbt,en,https://www.youtube.com/hashtag/dbt,"usar também no TikTok, Instagram e LinkedIn"
+#duckdb,tag de vídeo,—,DuckDB,en,https://www.youtube.com/hashtag/duckdb,"usar também no TikTok, Instagram e LinkedIn"
+#apacheiceberg,tag de vídeo,—,Iceberg,en,https://www.youtube.com/hashtag/apacheiceberg,"usar também no TikTok, Instagram e LinkedIn"
+#lakehouse,tag de vídeo,—,lakehouse,en,https://www.youtube.com/hashtag/lakehouse,"usar também no TikTok, Instagram e LinkedIn"
+#dataanalytics,tag de vídeo,—,analytics,en,https://www.youtube.com/hashtag/dataanalytics,"usar também no TikTok, Instagram e LinkedIn"
+#powerbi,tag de vídeo,—,Power BI,en,https://www.youtube.com/hashtag/powerbi,"usar também no TikTok, Instagram e LinkedIn"
+#sql,tag de vídeo,—,SQL,en,https://www.youtube.com/hashtag/sql,"usar também no TikTok, Instagram e LinkedIn"
+#datascience,tag de vídeo,—,data science,en,https://www.youtube.com/hashtag/datascience,"usar também no TikTok, Instagram e LinkedIn"
+#cienciadedados,tag de vídeo,—,data science,pt,https://www.youtube.com/hashtag/cienciadedados,"usar também no TikTok, Instagram e LinkedIn"
+#machinelearning,tag de vídeo,—,ML,en,https://www.youtube.com/hashtag/machinelearning,"usar também no TikTok, Instagram e LinkedIn"
+#mlops,tag de vídeo,—,MLOps,en,https://www.youtube.com/hashtag/mlops,"usar também no TikTok, Instagram e LinkedIn"
+#timeseries,tag de vídeo,—,séries temporais,en,https://www.youtube.com/hashtag/timeseries,"usar também no TikTok, Instagram e LinkedIn"
+#forecasting,tag de vídeo,—,previsão,en,https://www.youtube.com/hashtag/forecasting,"usar também no TikTok, Instagram e LinkedIn"
+#llm,tag de vídeo,—,LLMs,en,https://www.youtube.com/hashtag/llm,"usar também no TikTok, Instagram e LinkedIn"
+#genai,tag de vídeo,—,IA generativa,en,https://www.youtube.com/hashtag/genai,"usar também no TikTok, Instagram e LinkedIn"
+#aiagents,tag de vídeo,—,agentes,en,https://www.youtube.com/hashtag/aiagents,"usar também no TikTok, Instagram e LinkedIn"
+#agenticai,tag de vídeo,—,agentes,en,https://www.youtube.com/hashtag/agenticai,"usar também no TikTok, Instagram e LinkedIn"
+#agenticcommerce,tag de vídeo,—,comércio com agentes,en,https://www.youtube.com/hashtag/agenticcommerce,"usar também no TikTok, Instagram e LinkedIn"
+#mcp,tag de vídeo,—,Model Context Protocol,en,https://www.youtube.com/hashtag/mcp,"usar também no TikTok, Instagram e LinkedIn"
+#semanticlayer,tag de vídeo,—,camada semântica,en,https://www.youtube.com/hashtag/semanticlayer,"usar também no TikTok, Instagram e LinkedIn"
+#rag,tag de vídeo,—,RAG,en,https://www.youtube.com/hashtag/rag,"usar também no TikTok, Instagram e LinkedIn"
+#claudecode,tag de vídeo,—,agentes de código,en,https://www.youtube.com/hashtag/claudecode,"usar também no TikTok, Instagram e LinkedIn"
+#inteligenciaartificial,tag de vídeo,—,IA,pt,https://www.youtube.com/hashtag/inteligenciaartificial,"usar também no TikTok, Instagram e LinkedIn"
+#awsreinvent,tag de vídeo,—,AWS re:Invent,en,https://www.youtube.com/hashtag/awsreinvent,"usar também no TikTok, Instagram e LinkedIn"
+#ainews,tag de vídeo,—,notícias de IA,en,https://www.youtube.com/hashtag/ainews,"usar também no TikTok, Instagram e LinkedIn"
+#blackfriday,tag de vídeo,—,varejo,en,https://www.youtube.com/hashtag/blackfriday,"usar também no TikTok, Instagram e LinkedIn"

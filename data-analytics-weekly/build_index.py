@@ -46,6 +46,8 @@ h1 i{{display:block;font-weight:400;color:#8A6C33}}
 p.lede{{max-width:60ch;margin:16px 0 22px}}
 .go{{display:inline-block;background:#0C2E20;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px}}
 .go:hover,.go:focus-visible{{background:#1F7A4D;outline:none}}
+.go.ghost{{background:transparent;color:#0C2E20;border:2px solid #0C2E20;padding:10px 18px;margin-left:6px}}
+.go.ghost:hover,.go.ghost:focus-visible{{background:#0C2E20;color:#fff}}
 h2{{font:700 22px Georgia,serif;margin:40px 0 8px}}
 ul{{list-style:none;margin:0;padding:0;border-top:1px solid rgba(12,46,32,.35)}}
 li a{{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(12,46,32,.35);text-decoration:none;color:inherit}}
@@ -60,7 +62,7 @@ footer{{margin-top:36px;font-size:13px;color:#4A4A4A}}
 <div class="top">Dados &amp; Analytics · Leitura semanal</div>
 <h1>Data &amp; Analytics<i>Weekly</i></h1>
 <p class="lede">Notícias, lançamentos, cases e eventos de engenharia de dados, IA, agentes, produtos de dados e data science, explicados de forma didática, com o termo técnico entre parênteses.</p>
-{latest}
+{latest} <a class="go ghost" href="fontes/">Catálogo de fontes</a>
 <h2>Edições</h2>
 <ul>
 {rows}

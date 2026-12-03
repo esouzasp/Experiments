@@ -8,6 +8,11 @@ Newsletter semanal sobre engenharia de dados, Databricks, IA e agentes, produtos
 data-analytics-weekly/
 ├── index.html          # lista de edições (gerada por build_index.py)
 ├── build_index.py      # gera o index.html a partir das pastas AAAA-MM-DD
+├── build_fontes.py     # gera fontes/index.html a partir de fontes/fontes.csv
+├── fontes/
+│   ├── fontes.csv      # catálogo de fontes (nome, tipo, porte, tema, idioma, url)
+│   ├── make_catalog.py # lista-fonte que gera o fontes.csv
+│   └── index.html      # página do catálogo, com busca e filtros
 ├── AAAA-MM-DD/
 │   └── index.html      # uma edição
 └── guardrail/
@@ -20,7 +25,12 @@ data-analytics-weekly/
 1. Crie a pasta `AAAA-MM-DD/` com o `index.html` da edição.
 2. Rode o guardrail: `python data-analytics-weekly/guardrail/check.py`
 3. Gere o índice: `python data-analytics-weekly/build_index.py`
+   (se mudou o catálogo: `python data-analytics-weekly/fontes/make_catalog.py data-analytics-weekly/fontes/fontes.csv` e `python data-analytics-weekly/build_fontes.py`)
 4. Faça o commit e o push. O workflow `data-analytics-weekly-guardrail` roda o mesmo check e falha se encontrar algo.
+
+## Catálogo de fontes
+
+`fontes/` reúne as fontes varridas toda semana: portais grandes e médios, imprensa especializada em dados e IA, varejo, sites brasileiros, newsletters, agregadores, blogs oficiais, podcasts, canais de YouTube e tags de vídeo. O ranking "Mais citadas da semana" conta veículos distintos dentro desse catálogo; blogs oficiais e press releases não contam como repercussão.
 
 ## Guardrail: nada de informação interna
 

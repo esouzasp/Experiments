@@ -12,7 +12,7 @@ Coleção de aplicações experimentais. Cada aplicação vive na sua própria p
 
 | Projeto | O que é | Pasta |
 |---|---|---|
-| Data & Analytics Weekly | Newsletter semanal de engenharia de dados, IA, agentes, produtos de dados e data science. Uma página HTML por edição, com guardrail que bloqueia informação interna. | [`data-analytics-weekly`](data-analytics-weekly) |
+| Data & Analytics Weekly | Newsletter semanal de engenharia de dados, IA, agentes, produtos de dados e data science. Uma página HTML por edição, catálogo de 247 fontes (`fontes/`) e guardrail que bloqueia informação interna. | [`data-analytics-weekly`](data-analytics-weekly) |
 
 ## Estrutura
 
@@ -24,7 +24,7 @@ experiments/
 │       ├── src/worker.js     # código do servidor (opcional para apps só estáticos)
 │       ├── public/           # páginas e arquivos estáticos
 │       └── README.md         # o que o app faz e como rodar
-├── data-analytics-weekly/    # newsletter semanal (HTML por edição + guardrail)
+├── data-analytics-weekly/    # newsletter semanal (HTML por edição, catálogo de fontes, guardrail)
 ├── CLAUDE.md / AGENTS.md     # instruções para agentes (sempre atualizar este README)
 └── .github/workflows/
     ├── deploy.yml            # publica no Cloudflare os apps alterados
